@@ -1,0 +1,14 @@
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\bin\Debug\net10.0\CSharpFoundations.exe
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\bin\Debug\net10.0\CSharpFoundations.deps.json
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\bin\Debug\net10.0\CSharpFoundations.runtimeconfig.json
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\bin\Debug\net10.0\CSharpFoundations.dll
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\bin\Debug\net10.0\CSharpFoundations.pdb
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\CSharpFoundations.GeneratedMSBuildEditorConfig.editorconfig
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\CSharpFoundations.AssemblyInfoInputs.cache
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\CSharpFoundations.AssemblyInfo.cs
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\CSharpFoundations.csproj.CoreCompileInputs.cache
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\CSharpFoundations.dll
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\refint\CSharpFoundations.dll
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\CSharpFoundations.pdb
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\CSharpFoundations.genruntimeconfig.cache
+C:\.NET\.NET1\dotnet-learning\CSharpFoundations\obj\Debug\net10.0\ref\CSharpFoundations.dll
